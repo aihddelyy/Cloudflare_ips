@@ -1,42 +1,44 @@
 ﻿IP地址,端口号,网络延迟,扫描方式,下载速度,数据中心,落地区域,地区,城市
-108.162.198.7,443,53ms,TCPing,76.18MB/s,NRT,JP,Asia Pacific,Tokyo
-162.159.17.176,443,75ms,TCPing,46.06MB/s,SIN,SG,Asia Pacific,Singapore
-172.64.38.29,443,76ms,TCPing,45.90MB/s,SIN,SG,Asia Pacific,Singapore
-8.35.211.128,443,75ms,TCPing,45.77MB/s,SIN,SG,Asia Pacific,Singapore
-162.159.23.62,443,76ms,TCPing,45.46MB/s,SIN,SG,Asia Pacific,Singapore
-172.64.150.111,443,75ms,TCPing,44.99MB/s,SIN,SG,Asia Pacific,Singapore
-162.159.16.198,443,75ms,TCPing,44.49MB/s,SIN,SG,Asia Pacific,Singapore
-104.18.39.87,443,75ms,TCPing,42.35MB/s,SIN,SG,Asia Pacific,Singapore
-162.159.18.49,443,76ms,TCPing,35.83MB/s,SIN,SG,Asia Pacific,Singapore
-162.159.1.40,443,75ms,TCPing,34.95MB/s,SIN,SG,Asia Pacific,Singapore
-173.245.58.91,443,75ms,TCPing,34.14MB/s,SIN,SG,Asia Pacific,Singapore
-104.18.34.88,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.18.37.110,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.18.38.164,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.18.43.174,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-108.162.193.9,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-108.162.196.255,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.0.168,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.19.195,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.39.74,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.45.55,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.21.239.105,443,165ms,TCPing,22.24MB/s,SJC,US,North America,San Jose
-104.19.249.229,443,157ms,TCPing,14.76MB/s,SJC,US,North America,San Jose
-104.19.76.215,443,176ms,TCPing,12.45MB/s,SJC,US,North America,San Jose
-104.19.90.205,443,163ms,TCPing,9.75MB/s,SJC,US,North America,San Jose
-104.17.119.12,443,165ms,TCPing,9.47MB/s,SJC,US,North America,San Jose
-104.19.104.231,443,165ms,TCPing,8.27MB/s,SJC,US,North America,San Jose
-104.16.18.85,443,161ms,TCPing,6.20MB/s,SJC,US,North America,San Jose
-104.16.3.10,443,171ms,TCPing,5.54MB/s,SJC,US,North America,San Jose
-104.18.125.126,443,175ms,TCPing,5.19MB/s,SJC,US,North America,San Jose
-104.17.94.140,443,168ms,TCPing,5.12MB/s,SJC,US,North America,San Jose
-104.16.118.246,443,163ms,TCPing,3.41MB/s,SJC,US,North America,San Jose
-104.18.152.198,443,161ms,TCPing,2.38MB/s,SJC,US,North America,San Jose
-104.19.63.90,443,162ms,TCPing,1.54MB/s,SJC,US,North America,San Jose
-104.21.224.95,443,164ms,TCPing,1.05MB/s,SJC,US,North America,San Jose
-104.19.218.23,443,156ms,TCPing,,SJC,US,North America,San Jose
-104.19.67.213,443,156ms,TCPing,,SJC,US,North America,San Jose
-104.16.69.214,443,157ms,TCPing,,SJC,US,North America,San Jose
-172.65.221.223,443,157ms,TCPing,,SJC,US,North America,San Jose
-104.16.117.113,443,158ms,TCPing,,SJC,US,North America,San Jose
-104.16.155.202,443,158ms,TCPing,,SJC,US,North America,San Jose
+108.162.198.63,443,55ms,TCPing,77.22MB/s,NRT,JP,Asia Pacific,Tokyo
+172.64.52.82,443,67ms,TCPing,54.20MB/s,NRT,JP,Asia Pacific,Tokyo
+172.64.53.42,443,66ms,TCPing,41.59MB/s,NRT,JP,Asia Pacific,Tokyo
+162.159.4.196,443,75ms,TCPing,52.98MB/s,SIN,SG,Asia Pacific,Singapore
+108.162.195.53,443,75ms,TCPing,47.84MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.16.120,443,74ms,TCPing,46.40MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.21.177,443,75ms,TCPing,45.45MB/s,SIN,SG,Asia Pacific,Singapore
+172.64.48.226,443,74ms,TCPing,43.30MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.26.56,443,74ms,TCPing,39.53MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.25.106,443,75ms,TCPing,36.72MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.42.117,443,75ms,TCPing,35.10MB/s,SIN,SG,Asia Pacific,Singapore
+198.41.223.122,443,75ms,TCPing,34.11MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.15.164,443,74ms,TCPing,33.35MB/s,SIN,SG,Asia Pacific,Singapore
+104.18.41.196,443,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+108.162.193.98,443,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.12.66,443,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.34.64,443,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.46.29,443,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.49.129,443,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.32.42,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.33.250,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.35.215,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.45.72,443,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.17.56.153,443,156ms,TCPing,21.37MB/s,SJC,US,North America,San Jose
+104.16.245.245,443,155ms,TCPing,19.98MB/s,SJC,US,North America,San Jose
+104.21.233.191,443,154ms,TCPing,19.96MB/s,SJC,US,North America,San Jose
+104.17.187.33,443,160ms,TCPing,19.83MB/s,SJC,US,North America,San Jose
+104.16.115.64,443,156ms,TCPing,19.79MB/s,SJC,US,North America,San Jose
+104.17.46.231,443,159ms,TCPing,19.05MB/s,SJC,US,North America,San Jose
+104.17.24.202,443,157ms,TCPing,17.41MB/s,SJC,US,North America,San Jose
+162.159.252.101,443,161ms,TCPing,17.32MB/s,SJC,US,North America,San Jose
+172.66.3.121,443,158ms,TCPing,15.30MB/s,SJC,US,North America,San Jose
+104.16.109.35,443,162ms,TCPing,15.26MB/s,SJC,US,North America,San Jose
+104.19.148.81,443,148ms,TCPing,,SJC,US,North America,San Jose
+104.16.161.36,443,152ms,TCPing,,SJC,US,North America,San Jose
+104.16.81.16,443,152ms,TCPing,,SJC,US,North America,San Jose
+104.18.165.126,443,152ms,TCPing,,SJC,US,North America,San Jose
+104.16.149.12,443,153ms,TCPing,,SJC,US,North America,San Jose
+104.18.177.1,443,153ms,TCPing,,SJC,US,North America,San Jose
+104.19.182.235,443,153ms,TCPing,,SJC,US,North America,San Jose
+104.19.239.11,443,153ms,TCPing,,SJC,US,North America,San Jose
+104.21.235.87,443,153ms,TCPing,,SJC,US,North America,San Jose
+104.16.129.66,443,154ms,TCPing,,SJC,US,North America,San Jose
