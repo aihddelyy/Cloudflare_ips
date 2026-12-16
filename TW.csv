@@ -1,8 +1,8 @@
 ﻿IP地址,端口号,TLS,丢包率,扫描方式,网络延迟,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
-34.81.235.161,443,true,0%,TCPing,232ms,5.11MB/s,34.81.235.161,IPv4,34.81.235.161,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797432375.000
-36.235.155.92,443,true,0%,TCPing,113ms,0.02MB/s,2001:b030:a81d:a00::82:128,IPv6,36.235.155.92,SIN,TW,Asia Pacific,Singapore,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797432388.000
-35.206.247.113,443,true,0%,TCPing,302ms,0.02MB/s,2600:1902:20:3a8::,IPv6,35.206.247.113,TPE,TW,Asia Pacific,Taipei,AS15169,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797432389.000
-154.40.61.228,443,true,0%,TCPing,308ms,0.38MB/s,154.40.61.228,IPv4,154.40.61.228,HKG,TW,Asia Pacific,Hong Kong,AS151338,POLONETWORK LIMITED,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797432388.000
-121.254.78.105,12155,true,0%,TCPing,347ms,2.69MB/s,121.254.78.105,IPv4,121.254.78.105,TPE,TW,Asia Pacific,Taipei,AS17809,VEE TIME CORP.,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797432375.000
-34.81.27.246,443,true,0%,TCPing,400ms,4.43MB/s,34.81.27.246,IPv4,34.81.27.246,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797432376.000
-78.105.183.2,443,true,33%,TCPing,1830ms,测速失败,2a0a:d687:f008::f9,IPv6,78.105.183.2,TPE,TW,Asia Pacific,Taipei,AS142433,DATAWAVE GLOBAL LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797432392.000
+34.81.27.246,443,true,0%,TCPing,174ms,10.57MB/s,34.81.27.246,IPv4,34.81.27.246,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797445483.000
+154.40.61.228,443,true,0%,TCPing,304ms,5.38MB/s,154.40.61.228,IPv4,154.40.61.228,HKG,TW,Asia Pacific,Hong Kong,AS151338,POLONETWORK LIMITED,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797445484.000
+36.235.155.92,443,true,0%,TCPing,92ms,0.30MB/s,36.235.155.92,IPv4,36.235.155.92,LAX,TW,North America,Los Angeles,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797445485.000
+34.81.235.161,443,true,0%,TCPing,108ms,测速失败,34.81.235.161,IPv4,34.81.235.161,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797445483.000
+35.206.247.113,443,true,0%,TCPing,290ms,0.41MB/s,2600:1902:20:3a8::,IPv6,35.206.247.113,TPE,TW,Asia Pacific,Taipei,AS15169,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797445475.000
+121.254.78.105,12155,true,0%,TCPing,304ms,4.92MB/s,121.254.78.105,IPv4,121.254.78.105,TPE,TW,Asia Pacific,Taipei,AS17809,VEE TIME CORP.,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797445493.000
+78.105.183.2,443,true,0%,TCPing,308ms,4.43MB/s,2a0a:d687:f008::f9,IPv6,78.105.183.2,TPE,TW,Asia Pacific,Taipei,AS142433,DATAWAVE GLOBAL LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797445475.000
