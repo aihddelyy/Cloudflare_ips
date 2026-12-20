@@ -1,314 +1,348 @@
 ﻿IP地址,端口号,丢包率,网络延迟,扫描方式,下载速度,数据中心,落地区域,地区,城市
-172.64.52.224,443,0%,67ms,TCPing,47.88MB/s,NRT,JP,Asia Pacific,Tokyo
-108.162.198.30,443,0%,72ms,TCPing,41.84MB/s,NRT,JP,Asia Pacific,Tokyo
-104.18.39.254,443,0%,77ms,TCPing,43.75MB/s,SIN,SG,Asia Pacific,Singapore
-162.159.14.124,443,0%,82ms,TCPing,43.73MB/s,SIN,SG,Asia Pacific,Singapore
-162.159.60.24,443,0%,77ms,TCPing,43.66MB/s,SIN,SG,Asia Pacific,Singapore
-172.64.32.169,443,0%,77ms,TCPing,42.68MB/s,SIN,SG,Asia Pacific,Singapore
-172.64.159.237,443,0%,75ms,TCPing,42.67MB/s,SIN,SG,Asia Pacific,Singapore
-172.64.33.51,443,0%,75ms,TCPing,42.13MB/s,SIN,SG,Asia Pacific,Singapore
-172.64.49.169,443,0%,76ms,TCPing,41.37MB/s,SIN,SG,Asia Pacific,Singapore
-162.159.26.110,443,0%,76ms,TCPing,41.00MB/s,SIN,SG,Asia Pacific,Singapore
-104.18.40.248,443,0%,75ms,TCPing,35.00MB/s,SIN,SG,Asia Pacific,Singapore
-162.159.20.32,443,0%,77ms,TCPing,34.77MB/s,SIN,SG,Asia Pacific,Singapore
-108.162.195.113,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+108.162.198.30,443,0%,59ms,TCPing,65.74MB/s,NRT,JP,Asia Pacific,Tokyo
+172.64.53.192,443,0%,58ms,TCPing,57.85MB/s,NRT,JP,Asia Pacific,Tokyo
+162.159.20.32,443,0%,74ms,TCPing,46.21MB/s,SIN,SG,Asia Pacific,Singapore
+172.64.38.228,443,0%,74ms,TCPing,44.78MB/s,SIN,SG,Asia Pacific,Singapore
+172.64.148.203,443,0%,76ms,TCPing,44.53MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.6.24,443,0%,75ms,TCPing,44.08MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.35.52,443,0%,74ms,TCPing,43.73MB/s,SIN,SG,Asia Pacific,Singapore
+108.162.196.214,443,0%,73ms,TCPing,36.10MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.8.78,443,0%,74ms,TCPing,36.05MB/s,SIN,SG,Asia Pacific,Singapore
+172.64.50.224,443,0%,74ms,TCPing,35.84MB/s,SIN,SG,Asia Pacific,Singapore
+8.39.125.3,443,0%,75ms,TCPing,35.48MB/s,SIN,SG,Asia Pacific,Singapore
+162.159.10.83,443,0%,74ms,TCPing,34.13MB/s,SIN,SG,Asia Pacific,Singapore
+104.18.33.1,443,0%,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.37.223,443,0%,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.15.14,443,0%,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.48.144,443,0%,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.61.9,443,0%,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.152.254,443,0%,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.48.251,443,0%,74ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.32.117,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.35.215,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.36.112,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.38.243,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.43.60,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+108.162.194.93,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.0.19,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.1.68,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.12.149,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.18.125,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.19.85,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.2.193,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.22.106,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.24.48,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
 162.159.33.70,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.40.71,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.41.156,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.44.32,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.45.44,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.62.156,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.7.249,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.146.239,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.147.113,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.153.0,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.158.69,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.32.169,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.33.51,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
 172.64.34.76,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.18.38.243,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-108.162.194.93,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.11.153,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.12.149,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.16.219,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.18.125,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.19.85,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.21.25,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.25.200,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.35.52,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.38.54,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.41.156,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.45.44,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.48.144,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.61.9,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.62.156,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.8.78,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.147.113,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.153.0,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.41.52,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.42.147,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.48.251,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-8.35.211.103,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.18.43.60,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.18.44.213,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.18.46.216,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.22.106,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.39.156,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.43.244,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.58.249,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.7.249,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.150.24,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.154.159,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.158.69,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-172.64.35.22,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-198.41.211.157,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-108.162.193.126,443,0%,78ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-162.159.6.24,443,0%,82ms,TCPing,,SIN,SG,Asia Pacific,Singapore
-104.17.140.219,443,0%,214ms,TCPing,8.68MB/s,SJC,US,North America,San Jose
-198.41.219.181,443,0%,213ms,TCPing,8.62MB/s,SJC,US,North America,San Jose
-104.17.136.216,443,0%,208ms,TCPing,6.76MB/s,SJC,US,North America,San Jose
-104.17.131.182,443,0%,216ms,TCPing,6.61MB/s,SJC,US,North America,San Jose
-104.17.133.234,443,0%,205ms,TCPing,6.59MB/s,SJC,US,North America,San Jose
-104.17.158.42,443,0%,216ms,TCPing,5.94MB/s,SJC,US,North America,San Jose
-104.17.143.228,443,0%,209ms,TCPing,5.89MB/s,SJC,US,North America,San Jose
-104.17.1.242,443,10%,173ms,TCPing,5.73MB/s,SJC,US,North America,San Jose
-104.17.144.174,443,0%,200ms,TCPing,5.67MB/s,SJC,US,North America,San Jose
-104.19.68.98,443,10%,172ms,TCPing,5.51MB/s,SJC,US,North America,San Jose
-104.18.123.153,443,10%,162ms,TCPing,4.30MB/s,SJC,US,North America,San Jose
-104.19.240.224,443,0%,166ms,TCPing,3.19MB/s,SJC,US,North America,San Jose
-104.17.177.199,443,0%,164ms,TCPing,2.69MB/s,SJC,US,North America,San Jose
-104.19.140.161,443,0%,169ms,TCPing,2.50MB/s,SJC,US,North America,San Jose
-104.19.74.174,443,0%,163ms,TCPing,2.39MB/s,SJC,US,North America,San Jose
-104.19.250.209,443,0%,168ms,TCPing,2.38MB/s,SJC,US,North America,San Jose
-104.17.111.27,443,0%,173ms,TCPing,2.38MB/s,SJC,US,North America,San Jose
-190.93.244.143,443,10%,165ms,TCPing,2.31MB/s,SJC,US,North America,San Jose
-104.17.139.4,443,0%,224ms,TCPing,2.00MB/s,SJC,US,North America,San Jose
-104.18.148.254,443,0%,168ms,TCPing,1.97MB/s,SJC,US,North America,San Jose
-104.19.232.182,443,0%,162ms,TCPing,1.63MB/s,SJC,US,North America,San Jose
-104.17.107.181,443,0%,168ms,TCPing,1.62MB/s,SJC,US,North America,San Jose
-162.159.237.224,443,0%,218ms,TCPing,1.19MB/s,SJC,US,North America,San Jose
-104.17.147.233,443,0%,167ms,TCPing,0.72MB/s,SJC,US,North America,San Jose
-104.18.199.211,443,0%,173ms,TCPing,0.59MB/s,SJC,US,North America,San Jose
-104.16.131.196,443,0%,170ms,TCPing,0.54MB/s,SJC,US,North America,San Jose
-104.16.145.163,443,0%,168ms,TCPing,0.50MB/s,SJC,US,North America,San Jose
-104.19.76.103,443,0%,169ms,TCPing,0.49MB/s,SJC,US,North America,San Jose
-104.17.228.11,443,10%,163ms,TCPing,0.47MB/s,SJC,US,North America,San Jose
-104.17.142.113,443,0%,173ms,TCPing,0.47MB/s,SJC,US,North America,San Jose
-104.17.129.132,443,0%,171ms,TCPing,0.41MB/s,SJC,US,North America,San Jose
-104.18.245.146,443,0%,162ms,TCPing,0.39MB/s,SJC,US,North America,San Jose
-104.21.225.230,443,0%,172ms,TCPing,0.39MB/s,SJC,US,North America,San Jose
-104.18.151.23,443,0%,170ms,TCPing,0.38MB/s,SJC,US,North America,San Jose
-162.159.248.23,443,0%,169ms,TCPing,0.37MB/s,SJC,US,North America,San Jose
-104.16.39.49,443,0%,167ms,TCPing,0.36MB/s,SJC,US,North America,San Jose
-104.16.107.247,443,0%,167ms,TCPing,0.35MB/s,SJC,US,North America,San Jose
-104.19.145.205,443,0%,172ms,TCPing,0.33MB/s,SJC,US,North America,San Jose
-104.19.252.71,443,0%,165ms,TCPing,0.32MB/s,SJC,US,North America,San Jose
-104.21.224.193,443,0%,165ms,TCPing,0.32MB/s,SJC,US,North America,San Jose
-104.16.245.142,443,0%,167ms,TCPing,0.32MB/s,SJC,US,North America,San Jose
-104.17.85.237,443,0%,167ms,TCPing,0.32MB/s,SJC,US,North America,San Jose
-104.19.147.43,443,0%,168ms,TCPing,0.32MB/s,SJC,US,North America,San Jose
-104.17.138.132,443,0%,219ms,TCPing,0.32MB/s,SJC,US,North America,San Jose
-104.19.138.121,443,10%,164ms,TCPing,0.31MB/s,SJC,US,North America,San Jose
-104.19.58.49,443,0%,169ms,TCPing,0.31MB/s,SJC,US,North America,San Jose
-104.16.25.3,443,0%,169ms,TCPing,0.28MB/s,SJC,US,North America,San Jose
-104.18.214.65,443,0%,161ms,TCPing,0.27MB/s,SJC,US,North America,San Jose
-104.17.214.181,443,0%,163ms,TCPing,0.27MB/s,SJC,US,North America,San Jose
-104.17.57.4,443,0%,164ms,TCPing,0.27MB/s,SJC,US,North America,San Jose
-104.16.235.251,443,0%,168ms,TCPing,0.25MB/s,SJC,US,North America,San Jose
-104.18.171.66,443,0%,166ms,TCPing,0.24MB/s,SJC,US,North America,San Jose
-104.17.134.89,443,0%,212ms,TCPing,0.24MB/s,SJC,US,North America,San Jose
-104.17.153.252,443,0%,221ms,TCPing,0.24MB/s,SJC,US,North America,San Jose
-103.21.244.134,443,0%,167ms,TCPing,0.23MB/s,SJC,US,North America,San Jose
-104.21.236.237,443,0%,160ms,TCPing,0.22MB/s,SJC,US,North America,San Jose
-104.17.221.19,443,0%,169ms,TCPing,0.22MB/s,SJC,US,North America,San Jose
-104.18.240.165,443,0%,169ms,TCPing,0.22MB/s,SJC,US,North America,San Jose
-104.16.165.204,443,0%,161ms,TCPing,0.21MB/s,SJC,US,North America,San Jose
-104.18.60.8,443,0%,162ms,TCPing,0.19MB/s,SJC,US,North America,San Jose
-104.17.149.22,443,0%,167ms,TCPing,0.19MB/s,SJC,US,North America,San Jose
-104.19.39.154,443,10%,169ms,TCPing,0.19MB/s,SJC,US,North America,San Jose
-104.19.52.4,443,0%,162ms,TCPing,0.18MB/s,SJC,US,North America,San Jose
-104.16.166.229,443,0%,170ms,TCPing,0.18MB/s,SJC,US,North America,San Jose
-104.19.142.99,443,0%,170ms,TCPing,0.18MB/s,SJC,US,North America,San Jose
-104.19.165.252,443,0%,170ms,TCPing,0.18MB/s,SJC,US,North America,San Jose
-104.16.111.254,443,0%,163ms,TCPing,0.17MB/s,SJC,US,North America,San Jose
-104.19.122.22,443,10%,164ms,TCPing,0.17MB/s,SJC,US,North America,San Jose
-104.17.170.174,443,0%,167ms,TCPing,0.17MB/s,SJC,US,North America,San Jose
-104.19.109.185,443,0%,168ms,TCPing,0.17MB/s,SJC,US,North America,San Jose
-104.17.82.58,443,0%,165ms,TCPing,0.16MB/s,SJC,US,North America,San Jose
-104.19.131.64,443,0%,164ms,TCPing,0.15MB/s,SJC,US,North America,San Jose
-104.16.239.91,443,0%,168ms,TCPing,0.13MB/s,SJC,US,North America,San Jose
-104.19.120.80,443,0%,171ms,TCPing,0.13MB/s,SJC,US,North America,San Jose
-104.17.47.23,443,20%,155ms,TCPing,,SJC,US,North America,San Jose
-104.19.10.124,443,30%,155ms,TCPing,,SJC,US,North America,San Jose
-104.18.113.238,443,30%,156ms,TCPing,,SJC,US,North America,San Jose
-104.19.21.167,443,10%,157ms,TCPing,,SJC,US,North America,San Jose
-104.16.53.72,443,40%,158ms,TCPing,,SJC,US,North America,San Jose
-104.17.210.61,443,30%,158ms,TCPing,,SJC,US,North America,San Jose
-104.19.98.251,443,10%,158ms,TCPing,,SJC,US,North America,San Jose
-104.16.26.143,443,20%,159ms,TCPing,,SJC,US,North America,San Jose
-104.16.88.46,443,20%,159ms,TCPing,,SJC,US,North America,San Jose
-104.17.204.191,443,40%,159ms,TCPing,,SJC,US,North America,San Jose
-104.18.1.193,443,30%,159ms,TCPing,,SJC,US,North America,San Jose
-104.19.96.81,443,10%,159ms,TCPing,,SJC,US,North America,San Jose
-104.16.119.76,443,10%,160ms,TCPing,,SJC,US,North America,San Jose
-104.16.242.164,443,10%,160ms,TCPing,,SJC,US,North America,San Jose
-104.16.41.52,443,10%,160ms,TCPing,,SJC,US,North America,San Jose
-8.39.214.126,443,40%,160ms,TCPing,,SJC,US,North America,San Jose
+172.64.35.22,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.42.147,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.49.169,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+173.245.59.55,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+8.35.211.103,443,0%,75ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.18.34.85,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+108.162.193.126,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.149.28,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+172.64.150.24,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+173.245.58.225,443,0%,76ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.9.9,443,0%,77ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+162.159.14.124,443,0%,80ms,TCPing,,SIN,SG,Asia Pacific,Singapore
+104.16.118.230,443,0%,160ms,TCPing,18.03MB/s,SJC,US,North America,San Jose
+104.18.223.237,443,0%,156ms,TCPing,17.64MB/s,SJC,US,North America,San Jose
+104.16.74.84,443,0%,165ms,TCPing,15.25MB/s,SJC,US,North America,San Jose
+104.18.71.116,443,0%,155ms,TCPing,14.75MB/s,SJC,US,North America,San Jose
+172.66.1.233,443,0%,162ms,TCPing,12.57MB/s,SJC,US,North America,San Jose
+104.18.15.219,443,0%,159ms,TCPing,11.60MB/s,SJC,US,North America,San Jose
+104.17.77.215,443,0%,155ms,TCPing,10.07MB/s,SJC,US,North America,San Jose
+104.16.0.182,443,0%,157ms,TCPing,9.03MB/s,SJC,US,North America,San Jose
+104.19.244.87,443,0%,162ms,TCPing,9.00MB/s,SJC,US,North America,San Jose
+104.18.222.101,443,0%,160ms,TCPing,8.07MB/s,SJC,US,North America,San Jose
+104.19.79.35,443,0%,153ms,TCPing,,SJC,US,North America,San Jose
+172.64.85.174,443,10%,153ms,TCPing,,SJC,US,North America,San Jose
+104.16.191.64,443,10%,154ms,TCPing,,SJC,US,North America,San Jose
+104.17.93.44,443,0%,154ms,TCPing,,SJC,US,North America,San Jose
+172.64.84.62,443,0%,154ms,TCPing,,SJC,US,North America,San Jose
+104.16.45.100,443,0%,155ms,TCPing,,SJC,US,North America,San Jose
+104.17.100.113,443,0%,155ms,TCPing,,SJC,US,North America,San Jose
+104.16.225.173,443,0%,156ms,TCPing,,SJC,US,North America,San Jose
+104.16.69.86,443,0%,156ms,TCPing,,SJC,US,North America,San Jose
+104.17.119.181,443,0%,156ms,TCPing,,SJC,US,North America,San Jose
+104.17.32.117,443,0%,156ms,TCPing,,SJC,US,North America,San Jose
+104.18.186.247,443,0%,156ms,TCPing,,SJC,US,North America,San Jose
+104.18.233.76,443,0%,156ms,TCPing,,SJC,US,North America,San Jose
+104.19.140.161,443,0%,156ms,TCPing,,SJC,US,North America,San Jose
+104.19.25.81,443,0%,156ms,TCPing,,SJC,US,North America,San Jose
+104.16.48.221,443,10%,157ms,TCPing,,SJC,US,North America,San Jose
+104.18.189.33,443,0%,157ms,TCPing,,SJC,US,North America,San Jose
+104.19.142.99,443,0%,157ms,TCPing,,SJC,US,North America,San Jose
+104.19.251.148,443,0%,157ms,TCPing,,SJC,US,North America,San Jose
+104.19.31.205,443,0%,157ms,TCPing,,SJC,US,North America,San Jose
+104.16.3.90,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.16.4.181,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.17.130.28,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.17.137.79,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.17.203.70,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.17.204.191,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.17.34.42,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.17.57.4,443,10%,158ms,TCPing,,SJC,US,North America,San Jose
+104.18.191.93,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.18.97.180,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.19.182.100,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.19.27.188,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+172.64.87.136,443,0%,158ms,TCPing,,SJC,US,North America,San Jose
+104.16.126.226,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.16.154.231,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.16.229.204,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.16.43.8,443,10%,159ms,TCPing,,SJC,US,North America,San Jose
+104.17.111.27,443,10%,159ms,TCPing,,SJC,US,North America,San Jose
+104.17.126.49,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.17.145.242,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.17.182.98,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.17.233.110,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.17.248.227,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.17.53.80,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.17.67.94,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.18.163.29,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.18.209.96,443,10%,159ms,TCPing,,SJC,US,North America,San Jose
+104.18.240.165,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.18.244.152,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.19.100.6,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.19.193.229,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.19.197.232,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.19.23.145,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.19.246.31,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.19.65.96,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+198.41.209.221,443,0%,159ms,TCPing,,SJC,US,North America,San Jose
+104.16.19.232,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.16.223.167,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.16.80.94,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.17.156.121,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.17.200.55,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.17.22.218,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.17.252.143,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.17.3.246,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.17.43.193,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.105.245,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.11.96,443,10%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.125.75,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.128.248,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.203.104,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.22.132,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.28.67,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.62.228,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.18.96.52,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.19.160.57,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.19.34.187,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.19.85.178,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+172.64.66.240,443,10%,160ms,TCPing,,SJC,US,North America,San Jose
+172.65.203.183,443,0%,160ms,TCPing,,SJC,US,North America,San Jose
+104.16.101.26,443,10%,161ms,TCPing,,SJC,US,North America,San Jose
+104.16.142.197,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
 104.16.15.164,443,10%,161ms,TCPing,,SJC,US,North America,San Jose
-104.16.94.168,443,20%,161ms,TCPing,,SJC,US,North America,San Jose
-104.19.181.27,443,30%,161ms,TCPing,,SJC,US,North America,San Jose
-104.16.139.16,443,20%,162ms,TCPing,,SJC,US,North America,San Jose
-104.16.209.173,443,20%,162ms,TCPing,,SJC,US,North America,San Jose
-104.16.217.38,443,10%,162ms,TCPing,,SJC,US,North America,San Jose
-104.16.220.188,443,20%,162ms,TCPing,,SJC,US,North America,San Jose
-104.16.99.7,443,40%,162ms,TCPing,,SJC,US,North America,San Jose
-104.19.191.142,443,10%,162ms,TCPing,,SJC,US,North America,San Jose
-104.19.215.124,443,30%,162ms,TCPing,,SJC,US,North America,San Jose
-104.19.25.81,443,10%,162ms,TCPing,,SJC,US,North America,San Jose
-104.21.237.237,443,20%,162ms,TCPing,,SJC,US,North America,San Jose
-141.101.123.95,443,10%,162ms,TCPing,,SJC,US,North America,San Jose
-104.16.173.187,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-104.16.30.3,443,20%,163ms,TCPing,,SJC,US,North America,San Jose
-104.16.52.122,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-104.16.57.109,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-104.16.9.116,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-104.17.237.167,443,20%,163ms,TCPing,,SJC,US,North America,San Jose
-104.18.137.164,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-104.18.232.107,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-104.18.48.75,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-104.21.234.129,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-172.64.86.52,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
-198.41.199.60,443,20%,163ms,TCPing,,SJC,US,North America,San Jose
-104.16.157.234,443,20%,164ms,TCPing,,SJC,US,North America,San Jose
-104.16.19.232,443,20%,164ms,TCPing,,SJC,US,North America,San Jose
-104.16.237.153,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.16.67.111,443,30%,164ms,TCPing,,SJC,US,North America,San Jose
-104.17.22.218,443,20%,164ms,TCPing,,SJC,US,North America,San Jose
-104.17.98.77,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.18.163.29,443,20%,164ms,TCPing,,SJC,US,North America,San Jose
-104.18.17.140,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.18.79.95,443,20%,164ms,TCPing,,SJC,US,North America,San Jose
-104.19.1.101,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.19.199.138,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.19.217.160,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.19.220.211,443,40%,164ms,TCPing,,SJC,US,North America,San Jose
-104.19.28.182,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.19.53.42,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.19.83.99,443,20%,164ms,TCPing,,SJC,US,North America,San Jose
-23.227.38.135,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
-104.16.12.200,443,20%,165ms,TCPing,,SJC,US,North America,San Jose
-104.16.177.68,443,30%,165ms,TCPing,,SJC,US,North America,San Jose
-104.16.246.125,443,40%,165ms,TCPing,,SJC,US,North America,San Jose
-104.16.80.94,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.16.86.200,443,20%,165ms,TCPing,,SJC,US,North America,San Jose
-104.17.13.159,443,20%,165ms,TCPing,,SJC,US,North America,San Jose
-104.17.145.242,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.17.173.2,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.17.226.204,443,20%,165ms,TCPing,,SJC,US,North America,San Jose
-104.17.251.199,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.17.3.246,443,20%,165ms,TCPing,,SJC,US,North America,San Jose
-104.18.132.235,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.18.180.61,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.18.187.213,443,30%,165ms,TCPing,,SJC,US,North America,San Jose
-104.18.58.1,443,30%,165ms,TCPing,,SJC,US,North America,San Jose
-104.19.104.90,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.19.195.202,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.19.70.213,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-172.65.221.114,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
-104.16.124.254,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
-104.16.81.117,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
-104.16.85.96,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
-104.17.122.205,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
-104.17.141.75,443,20%,166ms,TCPing,,SJC,US,North America,San Jose
-104.17.15.198,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
-104.17.156.121,443,20%,166ms,TCPing,,SJC,US,North America,San Jose
-104.17.159.35,443,20%,166ms,TCPing,,SJC,US,North America,San Jose
-104.17.27.32,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
-104.17.7.218,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
-104.18.195.147,443,30%,166ms,TCPing,,SJC,US,North America,San Jose
-104.18.200.210,443,20%,166ms,TCPing,,SJC,US,North America,San Jose
-104.18.8.7,443,20%,166ms,TCPing,,SJC,US,North America,San Jose
-141.101.115.203,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
-172.64.85.174,443,20%,166ms,TCPing,,SJC,US,North America,San Jose
-104.16.132.3,443,20%,167ms,TCPing,,SJC,US,North America,San Jose
-104.16.14.245,443,30%,167ms,TCPing,,SJC,US,North America,San Jose
-104.16.146.193,443,10%,167ms,TCPing,,SJC,US,North America,San Jose
-104.16.40.6,443,10%,167ms,TCPing,,SJC,US,North America,San Jose
-104.17.213.201,443,10%,167ms,TCPing,,SJC,US,North America,San Jose
-104.18.112.192,443,10%,167ms,TCPing,,SJC,US,North America,San Jose
-104.18.136.233,443,10%,167ms,TCPing,,SJC,US,North America,San Jose
-104.18.166.93,443,10%,167ms,TCPing,,SJC,US,North America,San Jose
-104.18.209.96,443,30%,167ms,TCPing,,SJC,US,North America,San Jose
-104.19.107.111,443,40%,167ms,TCPing,,SJC,US,North America,San Jose
-104.19.129.234,443,40%,167ms,TCPing,,SJC,US,North America,San Jose
-104.21.229.74,443,20%,167ms,TCPing,,SJC,US,North America,San Jose
-162.159.242.244,443,10%,167ms,TCPing,,SJC,US,North America,San Jose
-172.64.66.240,443,20%,167ms,TCPing,,SJC,US,North America,San Jose
-104.16.193.169,443,30%,168ms,TCPing,,SJC,US,North America,San Jose
-104.16.63.201,443,10%,168ms,TCPing,,SJC,US,North America,San Jose
-104.16.70.32,443,30%,168ms,TCPing,,SJC,US,North America,San Jose
-104.17.130.28,443,30%,168ms,TCPing,,SJC,US,North America,San Jose
-104.17.154.166,443,20%,168ms,TCPing,,SJC,US,North America,San Jose
-104.17.235.18,443,10%,168ms,TCPing,,SJC,US,North America,San Jose
-104.17.30.17,443,20%,168ms,TCPing,,SJC,US,North America,San Jose
-104.17.4.242,443,20%,168ms,TCPing,,SJC,US,North America,San Jose
-104.18.175.137,443,10%,168ms,TCPing,,SJC,US,North America,San Jose
-104.18.18.98,443,10%,168ms,TCPing,,SJC,US,North America,San Jose
-104.18.26.219,443,40%,168ms,TCPing,,SJC,US,North America,San Jose
-104.19.201.191,443,20%,168ms,TCPing,,SJC,US,North America,San Jose
-104.19.207.17,443,10%,168ms,TCPing,,SJC,US,North America,San Jose
-104.19.225.174,443,20%,168ms,TCPing,,SJC,US,North America,San Jose
-104.19.69.242,443,10%,168ms,TCPing,,SJC,US,North America,San Jose
-162.159.244.30,443,50%,168ms,TCPing,,SJC,US,North America,San Jose
-172.64.89.40,443,20%,168ms,TCPing,,SJC,US,North America,San Jose
-104.16.71.70,443,10%,169ms,TCPing,,SJC,US,North America,San Jose
-104.17.128.35,443,10%,169ms,TCPing,,SJC,US,North America,San Jose
-104.17.132.191,443,20%,169ms,TCPing,,SJC,US,North America,San Jose
-104.17.185.91,443,10%,169ms,TCPing,,SJC,US,North America,San Jose
-104.17.69.142,443,50%,169ms,TCPing,,SJC,US,North America,San Jose
-104.17.86.219,443,20%,169ms,TCPing,,SJC,US,North America,San Jose
-104.18.215.102,443,20%,169ms,TCPing,,SJC,US,North America,San Jose
-104.19.197.232,443,20%,169ms,TCPing,,SJC,US,North America,San Jose
-104.19.26.77,443,10%,169ms,TCPing,,SJC,US,North America,San Jose
-104.19.51.241,443,20%,169ms,TCPing,,SJC,US,North America,San Jose
-104.19.57.191,443,10%,169ms,TCPing,,SJC,US,North America,San Jose
-104.19.60.24,443,10%,169ms,TCPing,,SJC,US,North America,San Jose
-162.159.240.86,443,10%,169ms,TCPing,,SJC,US,North America,San Jose
-172.64.234.246,443,20%,169ms,TCPing,,SJC,US,North America,San Jose
-198.41.206.68,443,10%,169ms,TCPing,,SJC,US,North America,San Jose
-198.41.209.221,443,20%,169ms,TCPing,,SJC,US,North America,San Jose
-104.16.244.89,443,20%,170ms,TCPing,,SJC,US,North America,San Jose
-104.16.46.34,443,10%,170ms,TCPing,,SJC,US,North America,San Jose
-104.16.64.196,443,30%,170ms,TCPing,,SJC,US,North America,San Jose
-104.16.65.173,443,10%,170ms,TCPing,,SJC,US,North America,San Jose
-104.16.84.170,443,20%,170ms,TCPing,,SJC,US,North America,San Jose
-104.17.152.12,443,30%,170ms,TCPing,,SJC,US,North America,San Jose
-104.17.255.60,443,10%,170ms,TCPing,,SJC,US,North America,San Jose
-104.17.92.229,443,10%,170ms,TCPing,,SJC,US,North America,San Jose
-104.18.128.248,443,10%,170ms,TCPing,,SJC,US,North America,San Jose
-104.18.133.159,443,30%,170ms,TCPing,,SJC,US,North America,San Jose
-104.18.204.252,443,10%,170ms,TCPing,,SJC,US,North America,San Jose
-104.18.66.10,443,40%,170ms,TCPing,,SJC,US,North America,San Jose
-104.19.187.215,443,40%,170ms,TCPing,,SJC,US,North America,San Jose
-104.19.236.252,443,20%,170ms,TCPing,,SJC,US,North America,San Jose
-104.19.243.104,443,10%,170ms,TCPing,,SJC,US,North America,San Jose
-104.19.244.87,443,10%,170ms,TCPing,,SJC,US,North America,San Jose
-104.19.35.173,443,20%,170ms,TCPing,,SJC,US,North America,San Jose
-104.19.97.20,443,20%,170ms,TCPing,,SJC,US,North America,San Jose
-104.16.27.192,443,20%,171ms,TCPing,,SJC,US,North America,San Jose
-104.16.42.138,443,20%,171ms,TCPing,,SJC,US,North America,San Jose
-104.16.51.135,443,20%,171ms,TCPing,,SJC,US,North America,San Jose
-104.17.238.210,443,20%,171ms,TCPing,,SJC,US,North America,San Jose
-104.19.93.116,443,30%,171ms,TCPing,,SJC,US,North America,San Jose
-162.159.193.103,443,30%,171ms,TCPing,,SJC,US,North America,San Jose
-104.16.194.19,443,10%,172ms,TCPing,,SJC,US,North America,San Jose
-104.17.68.53,443,10%,172ms,TCPing,,SJC,US,North America,San Jose
-104.18.248.203,443,10%,172ms,TCPing,,SJC,US,North America,San Jose
-104.18.253.201,443,10%,172ms,TCPing,,SJC,US,North America,San Jose
-104.19.175.50,443,10%,172ms,TCPing,,SJC,US,North America,San Jose
-104.19.77.134,443,20%,172ms,TCPing,,SJC,US,North America,San Jose
-104.19.94.21,443,10%,172ms,TCPing,,SJC,US,North America,San Jose
-104.16.140.76,443,10%,173ms,TCPing,,SJC,US,North America,San Jose
-104.19.210.132,443,10%,173ms,TCPing,,SJC,US,North America,San Jose
-104.19.41.130,443,10%,173ms,TCPing,,SJC,US,North America,San Jose
-104.19.47.197,443,10%,173ms,TCPing,,SJC,US,North America,San Jose
-104.16.141.94,443,20%,174ms,TCPing,,SJC,US,North America,San Jose
-104.16.98.85,443,20%,174ms,TCPing,,SJC,US,North America,San Jose
-104.18.76.203,443,30%,174ms,TCPing,,SJC,US,North America,San Jose
-162.159.234.214,443,40%,174ms,TCPing,,SJC,US,North America,San Jose
-104.19.105.210,443,10%,175ms,TCPing,,SJC,US,North America,San Jose
-104.19.177.204,443,20%,176ms,TCPing,,SJC,US,North America,San Jose
-104.18.87.120,443,10%,178ms,TCPing,,SJC,US,North America,San Jose
-104.19.226.22,443,10%,179ms,TCPing,,SJC,US,North America,San Jose
-104.17.148.42,443,10%,198ms,TCPing,,SJC,US,North America,San Jose
-104.17.137.79,443,10%,205ms,TCPing,,SJC,US,North America,San Jose
-104.17.150.66,443,10%,215ms,TCPing,,SJC,US,North America,San Jose
-104.17.146.214,443,10%,216ms,TCPing,,SJC,US,North America,San Jose
+104.16.203.235,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.16.224.212,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.16.249.255,443,10%,161ms,TCPing,,SJC,US,North America,San Jose
+104.16.65.173,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.1.242,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.115.192,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.179.240,443,10%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.2.49,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.210.61,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.224.65,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.239.119,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.28.16,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.17.4.242,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.18.0.179,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.18.162.98,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.18.167.63,443,10%,161ms,TCPing,,SJC,US,North America,San Jose
+104.18.250.59,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.18.65.33,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.18.78.99,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.19.103.41,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.19.148.207,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.19.188.110,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+162.159.242.244,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+172.65.198.174,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+172.66.0.32,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+23.227.38.135,443,0%,161ms,TCPing,,SJC,US,North America,San Jose
+104.16.120.39,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.16.145.163,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.16.159.191,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.16.208.60,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.16.234.221,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.16.59.8,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.16.64.196,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.16.97.227,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.17.164.181,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.17.222.9,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.17.231.163,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.17.40.199,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.17.72.61,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.17.76.24,443,10%,162ms,TCPing,,SJC,US,North America,San Jose
+104.17.89.248,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.17.96.128,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.18.6.50,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.19.224.30,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.19.248.229,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.19.249.18,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.19.92.172,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.21.238.35,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+141.101.115.203,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+162.159.193.103,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+162.159.248.23,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+198.41.208.124,443,0%,162ms,TCPing,,SJC,US,North America,San Jose
+104.16.129.122,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.16.138.55,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.16.211.110,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.16.216.206,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
+104.16.221.220,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.16.39.49,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.17.107.181,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.17.127.246,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
+104.17.148.42,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.17.180.100,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.17.185.91,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.17.211.242,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.17.59.186,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.1.193,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.130.72,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.152.8,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.183.72,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.198.98,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.207.153,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.225.15,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.243.33,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.61.32,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.18.88.229,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.19.13.245,443,10%,163ms,TCPing,,SJC,US,North America,San Jose
+104.19.170.197,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.19.59.129,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.19.75.77,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.21.230.76,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+172.65.217.63,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+23.227.39.40,443,0%,163ms,TCPing,,SJC,US,North America,San Jose
+104.16.187.44,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.16.70.32,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.16.95.28,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.17.158.42,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.17.194.60,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.17.20.131,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
+104.17.202.178,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.17.218.49,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.17.230.209,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.17.99.39,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.18.13.245,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.18.86.61,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.19.183.163,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.19.194.193,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.19.211.62,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.19.6.229,443,0%,164ms,TCPing,,SJC,US,North America,San Jose
+104.19.91.121,443,10%,164ms,TCPing,,SJC,US,North America,San Jose
+104.16.104.113,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.16.146.193,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.16.147.194,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.16.152.169,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.16.174.102,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.16.245.142,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.17.133.234,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.17.150.66,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.17.152.12,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.17.163.221,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.17.171.33,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.17.232.128,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.17.45.7,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.18.150.153,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.18.178.89,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.18.180.61,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.18.236.173,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.18.29.43,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.18.63.189,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.19.136.160,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.19.14.238,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
+104.19.236.252,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.19.253.216,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.19.28.182,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.19.50.111,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.19.9.151,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+141.101.121.40,443,10%,165ms,TCPing,,SJC,US,North America,San Jose
+162.159.237.224,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+172.66.44.95,443,0%,165ms,TCPing,,SJC,US,North America,San Jose
+104.16.132.3,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.16.35.37,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.16.40.6,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.16.84.170,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.17.136.216,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.17.138.132,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.17.167.78,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.17.178.241,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.17.229.6,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.17.245.10,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.17.7.218,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.18.121.184,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.19.101.187,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.19.141.46,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.19.219.89,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.19.221.46,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.19.64.224,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+104.19.66.44,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+172.64.95.113,443,0%,166ms,TCPing,,SJC,US,North America,San Jose
+198.41.200.78,443,10%,166ms,TCPing,,SJC,US,North America,San Jose
+104.17.159.35,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.17.16.158,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.17.195.118,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.17.58.163,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.18.221.161,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.18.85.22,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.19.122.22,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.19.214.81,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.19.215.124,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.19.61.229,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+162.159.236.100,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+162.159.243.168,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+162.159.247.176,443,0%,167ms,TCPing,,SJC,US,North America,San Jose
+104.16.185.186,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.16.75.245,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.17.78.30,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.17.8.235,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.18.208.145,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.18.211.69,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.19.189.43,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.19.47.197,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.19.80.162,443,0%,168ms,TCPing,,SJC,US,North America,San Jose
+104.16.210.209,443,0%,169ms,TCPing,,SJC,US,North America,San Jose
+104.17.191.150,443,0%,169ms,TCPing,,SJC,US,North America,San Jose
+104.18.73.86,443,0%,169ms,TCPing,,SJC,US,North America,San Jose
+162.159.249.231,443,0%,169ms,TCPing,,SJC,US,North America,San Jose
+104.17.55.154,443,0%,170ms,TCPing,,SJC,US,North America,San Jose
+104.19.237.27,443,0%,170ms,TCPing,,SJC,US,North America,San Jose
+104.21.236.237,443,0%,170ms,TCPing,,SJC,US,North America,San Jose
+198.41.201.168,443,0%,170ms,TCPing,,SJC,US,North America,San Jose
+198.41.219.181,443,0%,170ms,TCPing,,SJC,US,North America,San Jose
+198.41.197.226,443,0%,171ms,TCPing,,SJC,US,North America,San Jose
+198.41.217.225,443,0%,171ms,TCPing,,SJC,US,North America,San Jose
+104.17.149.22,443,0%,172ms,TCPing,,SJC,US,North America,San Jose
+104.19.55.194,443,0%,172ms,TCPing,,SJC,US,North America,San Jose
+172.64.79.140,443,0%,174ms,TCPing,,SJC,US,North America,San Jose
+104.17.134.89,443,0%,175ms,TCPing,,SJC,US,North America,San Jose
+104.17.139.4,443,0%,178ms,TCPing,,SJC,US,North America,San Jose
+104.17.129.132,443,0%,179ms,TCPing,,SJC,US,North America,San Jose
+104.17.155.132,443,0%,179ms,TCPing,,SJC,US,North America,San Jose
+104.17.146.214,443,0%,180ms,TCPing,,SJC,US,North America,San Jose
+104.17.157.200,443,0%,180ms,TCPing,,SJC,US,North America,San Jose
+104.17.147.233,443,0%,181ms,TCPing,,SJC,US,North America,San Jose
+104.17.128.35,443,0%,182ms,TCPing,,SJC,US,North America,San Jose
+104.17.154.166,443,0%,182ms,TCPing,,SJC,US,North America,San Jose
+104.17.131.182,443,0%,183ms,TCPing,,SJC,US,North America,San Jose
+104.17.151.158,443,0%,183ms,TCPing,,SJC,US,North America,San Jose
+104.17.140.219,443,0%,186ms,TCPing,,SJC,US,North America,San Jose
