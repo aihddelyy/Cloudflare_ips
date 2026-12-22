@@ -1,7 +1,9 @@
 ﻿IP地址,端口号,TLS,丢包率,网络延迟,扫描方式,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
-104.155.200.123,443,true,0%,54ms,TCPing,50.38MB/s,104.155.200.123,IPv4,104.155.200.123,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797964084.000
-34.81.235.161,443,true,0%,186ms,TCPing,12.29MB/s,34.81.235.161,IPv4,34.81.235.161,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797964091.000
-35.234.9.190,8443,true,0%,186ms,TCPing,11.43MB/s,35.234.9.190,IPv4,35.234.9.190,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797964088.000
-151.242.189.33,443,true,0%,314ms,TCPing,7.19MB/s,2a12:bec0:162:5fe::,IPv6,151.242.189.33,TPE,TW,Asia Pacific,Taipei,AS212336,ByteVirt LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797964089.000
-1.165.68.168,4443,true,0%,104ms,TCPing,6.20MB/s,1.165.68.168,IPv4,1.165.68.168,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797964088.000
-125.229.205.26,443,true,0%,56ms,TCPing,未测速,2001:b011:e006:2d83:6afb:570e:b970:1ed9,IPv6,125.229.205.26,SIN,TW,Asia Pacific,Singapore,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797964097.000
+35.234.9.190,8443,true,0%,140ms,TCPing,46.98MB/s,35.234.9.190,IPv4,35.234.9.190,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797971343.000
+125.229.205.26,443,true,0%,52ms,TCPing,20.49MB/s,2001:b011:e006:2d83:64c:3ddb:b7c2:e5eb,IPv6,125.229.205.26,SIN,TW,Asia Pacific,Singapore,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797971343.000
+1.165.68.168,4443,true,0%,54ms,TCPing,12.84MB/s,1.165.68.168,IPv4,1.165.68.168,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797971345.000
+154.40.61.240,443,true,0%,311ms,TCPing,8.05MB/s,2400:70e0:baf:2::35,IPv6,154.40.61.240,HKG,HK,Asia Pacific,Hong Kong,AS151338,POLONETWORK LIMITED,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797971336.000
+151.242.189.33,443,true,0%,293ms,TCPing,6.58MB/s,2a12:bec0:162:5fe::,IPv6,151.242.189.33,TPE,TW,Asia Pacific,Taipei,AS212336,ByteVirt LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797971346.000
+34.81.235.161,443,true,0%,57ms,TCPing,未测速,34.81.235.161,IPv4,34.81.235.161,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797971353.000
+104.155.200.123,443,true,0%,187ms,TCPing,未测速,104.155.200.123,IPv4,104.155.200.123,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797971352.000
+78.105.183.2,443,true,0%,331ms,TCPing,未测速,2a0a:d687:f008::f9,IPv6,78.105.183.2,TPE,TW,Asia Pacific,Taipei,AS142433,DATAWAVE GLOBAL LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797971348.000
