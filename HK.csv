@@ -1,8 +1,11 @@
 IP地址,端口号,TLS,丢包率,网络延迟,扫描方式,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
-42.98.74.174,443,true,0%,213ms,TCPing,10.99MB/s,42.98.74.174,IPv4,42.98.74.174,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797977184.000
-182.16.82.166,8443,true,0%,39ms,TCPing,2.51MB/s,182.16.82.166,IPv4,182.16.82.166,HKG,HK,Asia Pacific,Hong Kong,AS45753,Netsec Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797977185.000
-8.210.40.146,443,true,0%,42ms,TCPing,0.40MB/s,8.210.40.146,IPv4,8.210.40.146,HKG,HK,Asia Pacific,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd.",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797977183.000
-43.135.116.13,443,true,0%,43ms,TCPing,1.36MB/s,119.28.90.161,IPv4,43.135.116.13,SIN,HK,Asia Pacific,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797977192.000
-219.76.13.170,443,true,0%,220ms,TCPing,2.78MB/s,219.76.13.170,IPv4,219.76.13.170,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797977185.000
-219.76.13.169,443,true,0%,269ms,TCPing,0.08MB/s,219.76.13.169,IPv4,219.76.13.169,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797977184.000
-85.189.89.120,443,true,0%,717ms,TCPing,0.03MB/s,2001:df1:7880:100::1a79,IPv6,85.189.89.120,HKG,HK,Asia Pacific,Hong Kong,AS139659,LUCIDACLOUD LIMITED,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1797977191.000
+43.168.16.67,443,true,0%,40ms,TCPing,92.56MB/s,43.175.120.120,IPv4,43.168.16.67,HKG,HK,Asia Pacific,Hong Kong,AS139341,ACE,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006636.000
+129.226.58.19,443,true,0%,41ms,TCPing,0.63MB/s,129.226.58.19,IPv4,129.226.58.19,SIN,HK,Asia Pacific,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006624.000
+23.141.52.44,443,true,0%,54ms,TCPing,测速失败,2400:c620:12:2a::a,IPv6,23.141.52.44,SIN,HK,Asia Pacific,Singapore,AS150452,LANDUPS LIMITED,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006629.000
+43.129.189.191,443,true,0%,179ms,TCPing,2.15MB/s,43.129.189.191,IPv4,43.129.189.191,SIN,HK,Asia Pacific,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006635.000
+23.148.28.252,443,true,0%,191ms,TCPing,1.05MB/s,152.175.1.103,IPv4,23.148.28.252,HKG,HK,Asia Pacific,Hong Kong,AS209554,ISIF OU,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006625.000
+141.11.140.91,8443,true,0%,332ms,TCPing,1.03MB/s,141.11.140.91,IPv4,141.11.140.91,HKG,HK,Asia Pacific,Hong Kong,AS32167,LSHIY LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006634.000
+219.76.13.164,443,true,0%,341ms,TCPing,0.10MB/s,219.76.13.164,IPv4,219.76.13.164,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006625.000
+219.76.13.170,443,true,0%,659ms,TCPing,1.88MB/s,219.76.13.170,IPv4,219.76.13.170,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006636.000
+219.76.13.169,443,true,0%,948ms,TCPing,0.06MB/s,219.76.13.169,IPv4,219.76.13.169,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006627.000
+42.98.74.174,443,true,0%,1020ms,TCPing,0.01MB/s,42.98.74.174,IPv4,42.98.74.174,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798006642.000
