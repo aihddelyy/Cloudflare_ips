@@ -1,6 +1,4 @@
 ﻿IP地址,端口号,TLS,丢包率,网络延迟,扫描方式,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
-1.165.68.168,4443,true,0%,1079ms,TCPing,11.11MB/s,1.165.68.168,IPv4,1.165.68.168,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798195696.000
-61.228.195.157,12156,true,0%,187ms,TCPing,0.21MB/s,61.228.195.157,IPv4,61.228.195.157,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798195683.000
-1.165.234.8,18076,true,0%,192ms,TCPing,0.36MB/s,1.165.234.8,IPv4,1.165.234.8,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798195693.000
-151.242.189.33,443,true,0%,663ms,TCPing,测速失败,2a12:bec0:162:5fe::,IPv6,151.242.189.33,TPE,TW,Asia Pacific,Taipei,AS212336,ByteVirt LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798195677.000
-154.40.61.240,443,true,0%,679ms,TCPing,0.18MB/s,2400:70e0:baf:2::35,IPv6,154.40.61.240,HKG,HK,Asia Pacific,Hong Kong,AS151338,POLONETWORK LIMITED,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798195685.000
+1.165.68.168,4443,true,0%,72ms,TCPing,6.53MB/s,1.165.68.168,IPv4,1.165.68.168,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798211281.000
+1.165.234.8,18076,true,0%,201ms,TCPing,0.67MB/s,1.165.234.8,IPv4,1.165.234.8,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798211291.000
+61.228.195.157,12156,true,0%,203ms,TCPing,1.03MB/s,61.228.195.157,IPv4,61.228.195.157,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798211272.000
