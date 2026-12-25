@@ -1,7 +1,6 @@
 IP地址,端口号,TLS,丢包率,网络延迟,扫描方式,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
-54.46.72.234,8040,true,0%,98ms,TCPing,26.75MB/s,54.46.72.234,IPv4,54.46.72.234,HKG,HK,Asia Pacific,Hong Kong,AS16509,"Amazon.com, Inc.",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798179942.000
-43.161.212.186,443,true,0%,49ms,TCPing,0.21MB/s,43.161.212.186,IPv4,43.161.212.186,HKG,HK,Asia Pacific,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798179936.000
-8.210.40.146,443,true,0%,49ms,TCPing,0.02MB/s,8.210.40.146,IPv4,8.210.40.146,HKG,HK,Asia Pacific,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd.",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798179931.000
-219.76.13.169,443,true,0%,593ms,TCPing,0.07MB/s,219.76.13.169,IPv4,219.76.13.169,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798179933.000
-47.86.176.143,443,true,0%,721ms,TCPing,0.18MB/s,47.86.176.143,IPv4,47.86.176.143,HKG,HK,Asia Pacific,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd.",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798179938.000
-212.11.30.105,443,true,0%,993ms,TCPing,测速失败,212.11.30.105,IPv4,212.11.30.105,HKG,HK,Asia Pacific,Hong Kong,AS212238,Datacamp Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798179946.000
+141.11.140.91,8443,true,0%,337ms,TCPing,6.15MB/s,141.11.140.91,IPv4,141.11.140.91,HKG,HK,Asia Pacific,Hong Kong,AS32167,LSHIY LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798186778.000
+43.135.116.13,443,true,0%,53ms,TCPing,0.77MB/s,119.28.90.161,IPv4,43.135.116.13,SIN,HK,Asia Pacific,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798186779.000
+219.76.13.169,443,true,0%,317ms,TCPing,0.11MB/s,219.76.13.169,IPv4,219.76.13.169,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798186778.000
+45.128.220.169,443,true,0%,352ms,TCPing,测速失败,45.128.220.169,IPv4,45.128.220.169,HKG,HK,Asia Pacific,Hong Kong,AS9312,xTom,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798186787.000
+54.46.72.234,8040,true,0%,1164ms,TCPing,测速失败,54.46.72.234,IPv4,54.46.72.234,HKG,HK,Asia Pacific,Hong Kong,AS16509,"Amazon.com, Inc.",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798186786.000
