@@ -1,4 +1,7 @@
-﻿IP地址,端口号,TLS,丢包率,网络延迟,扫描方式,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
-1.165.68.168,4443,true,0%,72ms,TCPing,6.53MB/s,1.165.68.168,IPv4,1.165.68.168,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798211281.000
-1.165.234.8,18076,true,0%,201ms,TCPing,0.67MB/s,1.165.234.8,IPv4,1.165.234.8,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798211291.000
-61.228.195.157,12156,true,0%,203ms,TCPing,1.03MB/s,61.228.195.157,IPv4,61.228.195.157,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798211272.000
+﻿IP地址,端口号,TLS,丢包率,扫描方式,网络延迟,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
+34.80.160.227,443,true,0%,TCPing,176ms,12.95MB/s,34.80.160.227,IPv4,34.80.160.227,TPE,TW,Asia Pacific,Taipei,AS396982,Google LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798344394.000
+36.235.49.79,12461,true,0%,TCPing,188ms,2.90MB/s,36.235.49.79,IPv4,36.235.49.79,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798344398.000
+61.228.195.157,12156,true,0%,TCPing,198ms,1.01MB/s,61.228.195.157,IPv4,61.228.195.157,SJC,TW,North America,San Jose,AS3462,Data Communication Business Group,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798344383.000
+154.40.61.228,443,true,0%,TCPing,321ms,1.17MB/s,154.40.61.228,IPv4,154.40.61.228,HKG,TW,Asia Pacific,Hong Kong,AS151338,POLONETWORK LIMITED,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798344403.000
+154.40.61.240,443,true,0%,TCPing,570ms,0.01MB/s,2400:70e0:baf:2::35,IPv6,154.40.61.240,HKG,HK,Asia Pacific,Hong Kong,AS151338,POLONETWORK LIMITED,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798344394.000
+78.105.183.2,443,true,0%,TCPing,635ms,0.01MB/s,2a0a:d687:f008::f9,IPv6,78.105.183.2,TPE,TW,Asia Pacific,Taipei,AS142433,DATAWAVE GLOBAL LLC,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798344388.000
