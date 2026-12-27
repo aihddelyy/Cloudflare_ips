@@ -1,9 +1,5 @@
 IP地址,端口号,TLS,丢包率,扫描方式,网络延迟,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
-43.168.16.67,443,true,0%,TCPing,26ms,129.43MB/s,43.175.120.120,IPv4,43.168.16.67,HKG,HK,Asia Pacific,Hong Kong,AS139341,ACE,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798401997.000
-156.226.172.29,443,true,0%,TCPing,105ms,22.72MB/s,156.226.172.29,IPv4,156.226.172.29,HKG,HK,Asia Pacific,Hong Kong,AS61112,AKILE LTD,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798401998.000
-45.128.220.169,443,true,0%,TCPing,338ms,5.55MB/s,45.128.220.169,IPv4,45.128.220.169,HKG,HK,Asia Pacific,Hong Kong,AS9312,xTom,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798401998.000
-129.226.58.19,443,true,0%,TCPing,27ms,3.60MB/s,129.226.58.19,IPv4,129.226.58.19,SIN,HK,Asia Pacific,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798401988.000
-147.90.27.47,443,true,0%,TCPing,175ms,0.05MB/s,212.11.30.105,IPv4,147.90.27.47,HKG,HK,Asia Pacific,Hong Kong,AS212238,Datacamp Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798401995.000
-103.145.144.80,443,true,0%,TCPing,207ms,0.98MB/s,103.145.144.80,IPv4,103.145.144.80,HKG,HK,Asia Pacific,Hong Kong,AS139811,"ANLIAN NETWORK TECHNOLOGY CO., LIMITED",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798401992.000
-219.76.13.164,443,true,0%,TCPing,211ms,0.12MB/s,219.76.13.164,IPv4,219.76.13.164,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798401989.000
-156.226.173.57,443,true,0%,TCPing,239ms,3.39MB/s,156.226.173.57,IPv4,156.226.173.57,HKG,HK,Asia Pacific,Hong Kong,AS61112,AKILE LTD,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798401990.000
+42.98.74.174,443,true,0%,TCPing,376ms,11.19MB/s,42.98.74.174,IPv4,42.98.74.174,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798409205.000
+43.161.212.186,443,true,0%,TCPing,54ms,6.01MB/s,43.161.212.186,IPv4,43.161.212.186,SIN,HK,Asia Pacific,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798409194.000
+129.226.58.19,443,true,0%,TCPing,26ms,0.57MB/s,129.226.58.19,IPv4,129.226.58.19,SIN,HK,Asia Pacific,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798409196.000
+103.145.144.80,443,true,0%,TCPing,205ms,0.98MB/s,103.145.144.80,IPv4,103.145.144.80,HKG,HK,Asia Pacific,Hong Kong,AS139811,"ANLIAN NETWORK TECHNOLOGY CO., LIMITED",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798409203.000
