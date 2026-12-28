@@ -1,7 +1,8 @@
 IP地址,端口号,TLS,丢包率,扫描方式,网络延迟,下载速度,出站IP,IP类型,原始输入,数据中心,源IP位置,地区,城市,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
-156.226.173.57,443,true,0%,TCPing,156ms,5.67MB/s,156.226.173.57,IPv4,156.226.173.57,HKG,HK,Asia Pacific,Hong Kong,AS61112,AKILE LTD,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798438592.000
-47.76.32.109,443,true,0%,TCPing,51ms,0.09MB/s,47.76.32.109,IPv4,47.76.32.109,HKG,HK,Asia Pacific,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd.",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798438593.000
-43.135.73.239,443,true,0%,TCPing,225ms,0.05MB/s,43.135.73.239,IPv4,43.135.73.239,SIN,HK,Asia Pacific,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798438586.000
-219.76.13.170,443,true,0%,TCPing,304ms,0.46MB/s,219.76.13.170,IPv4,219.76.13.170,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798438584.000
-219.76.13.164,443,true,0%,TCPing,511ms,0.17MB/s,219.76.13.164,IPv4,219.76.13.164,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798438583.000
-103.145.144.80,443,true,0%,TCPing,611ms,测速失败,103.145.144.80,IPv4,103.145.144.80,HKG,HK,Asia Pacific,Hong Kong,AS139811,"ANLIAN NETWORK TECHNOLOGY CO., LIMITED",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798438595.000
+47.76.32.109,443,true,0%,TCPing,29ms,12.73MB/s,47.76.32.109,IPv4,47.76.32.109,HKG,HK,Asia Pacific,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd.",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798460365.000
+64.90.18.212,443,true,0%,TCPing,35ms,2.23MB/s,64.90.18.212,IPv4,64.90.18.212,HKG,HK,Asia Pacific,Hong Kong,AS1014,NetLab Global,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798460368.000
+129.226.58.19,443,true,0%,TCPing,103ms,0.31MB/s,129.226.58.19,IPv4,129.226.58.19,HKG,HK,Asia Pacific,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798460360.000
+43.135.116.13,443,true,0%,TCPing,105ms,0.34MB/s,119.28.90.161,IPv4,43.135.116.13,HKG,HK,Asia Pacific,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue",https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798460363.000
+156.226.172.29,443,true,0%,TCPing,506ms,1.10MB/s,156.226.172.29,IPv4,156.226.172.29,HKG,HK,Asia Pacific,Hong Kong,AS61112,AKILE LTD,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798460360.000
+219.76.13.170,443,true,0%,TCPing,598ms,测速失败,219.76.13.170,IPv4,219.76.13.170,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798460370.000
+219.76.13.164,443,true,0%,TCPing,687ms,0.05MB/s,219.76.13.164,IPv4,219.76.13.164,HKG,HK,Asia Pacific,Hong Kong,AS4760,HKT Limited,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1798460374.000
